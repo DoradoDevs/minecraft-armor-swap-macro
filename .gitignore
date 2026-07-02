@@ -1,0 +1,40 @@
+# Personal calibration data (machine-specific screen coordinates + hotkey)
+settings.ini
+
+# AutoHotkey compiled output
+*.exe
+
+# Node / JS (not used, kept for safety if tooling is added)
+node_modules/
+dist/
+build/
+target/
+.next/
+
+# Python (not used, kept for safety)
+.venv/
+venv/
+__pycache__/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Keys / wallets
+*.pem
+*.key
+id.json
+*keypair*.json
+wallet*.json
+
+# Editor / OS / tooling
+.vercel
+.claude
+.DS_Store
+*.log

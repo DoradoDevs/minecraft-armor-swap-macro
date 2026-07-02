@@ -1,0 +1,30 @@
+; Example settings file for Minecraft Armor Swap Macro.
+;
+; You normally do NOT create this by hand. Just run ArmorSwap.ahk once and the
+; calibration wizard writes a real settings.ini for you. This example only
+; documents the format.
+;
+; The coordinates below are placeholders (all 0,0) - replace by calibrating,
+; or the macro will refuse to run until real slots are captured.
+
+[Hotkey]
+; Which key triggers the swap. Any of F1-F12.
+Key=F6
+
+[Settings]
+; Milliseconds to wait between clicks. Raise this if the game drops fast clicks.
+Delay=35
+
+[EquipSlots]
+; Screen coordinates (x,y) of your EQUIPPED armor slots on the character model.
+Helmet=0,0
+Chest=0,0
+Legs=0,0
+Boots=0,0
+
+[InvSlots]
+; Screen coordinates (x,y) of the INVENTORY slots holding your spare armor.
+Helmet=0,0
+Chest=0,0
+Legs=0,0
+Boots=0,0
